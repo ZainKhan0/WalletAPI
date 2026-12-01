@@ -1,0 +1,21 @@
+Backend work here is APIs other people build on. A wallet is a small example where correctness matters most.
+
+Build a small wallet service. Accounts hold a balance in paise, and money moves between them.
+
+The core
+all we need
+Create an account, deposit into it, transfer between two accounts, and read a balance
+A transfer can't take a balance below zero
+One test for a transfer that works and one for a transfer that's refused
+Stretches
+optional
+Idempotency keys, so a request sent twice has the effect of one
+A test that runs transfers at the same time and shows no money appears or disappears
+Data that survives a restart
+Good to know
+Any language; SQLite or in-memory storage is fine for the core
+A README line on how to run it. A live URL is welcome, never required
+The core is all we need. The stretches are optional, and skipping them does not count against you.
+Use Codex to build it. If you're unsure where to start, ask it to read the brief and propose a plan, then push back on the plan.
+Aim for about an hour. If you get stuck or run out of time, submit what you have and tell us where you stopped.
+Put it in a public Git repository, with no secrets or employer code in it.
